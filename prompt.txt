@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "The One Reply That Ends Any Group-Chat Argument": one message of 25 words or fewer that ends a heated group chat cold, written by main.py to /output/entry.txt (1-280 characters).
